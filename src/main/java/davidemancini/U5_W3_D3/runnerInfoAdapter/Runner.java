@@ -1,10 +1,12 @@
-package davidemancini.U5_W3_D3.entities;
+package davidemancini.U5_W3_D3.runnerInfoAdapter;
 
+import davidemancini.U5_W3_D3.entities.Info;
+import davidemancini.U5_W3_D3.entities.InfoAdapter;
+import davidemancini.U5_W3_D3.entities.UserData;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
 import java.text.SimpleDateFormat;
-import java.time.LocalDate;
 
 @Component
 public class Runner implements CommandLineRunner {
